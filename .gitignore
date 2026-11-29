@@ -1,0 +1,12 @@
+data/raw/*.csv
+data/processed/*.duckdb
+data/processed/*.duckdb.wal
+data/processed/*.tmp.duckdb
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.log
+

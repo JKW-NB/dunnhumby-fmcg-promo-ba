@@ -1,0 +1,263 @@
+{
+  "overview": {
+    "hh_cnt": 2500.0,
+    "baskets": 251552.0,
+    "net_sales": 7393261.48,
+    "shelf_sales": 8778917.7,
+    "retail_disc": 1378080.41,
+    "mfg_coupon_disc": 32283.01,
+    "match_coupon_disc": 7575.81,
+    "retail_disc_depth_pct": 15.7,
+    "avg_basket_sales": 29.39,
+    "avg_skus_per_basket": 10.15,
+    "retail_disc_basket_pct": 82.48,
+    "coupon_basket_pct": 5.5
+  },
+  "camp_type": [
+    {
+      "camp_type": "TypeA",
+      "camp_cnt": 5,
+      "avg_dur_d": 48.2,
+      "target_exposures": 3979.0,
+      "redempt_hh": 635.0,
+      "redempt_cnt": 1791.0,
+      "hh_redempt_pct": 15.96,
+      "redempt_share_pct": 77.26
+    },
+    {
+      "camp_type": "TypeB",
+      "camp_cnt": 19,
+      "avg_dur_d": 38.6,
+      "target_exposures": 2655.0,
+      "redempt_hh": 210.0,
+      "redempt_cnt": 454.0,
+      "hh_redempt_pct": 7.91,
+      "redempt_share_pct": 19.59
+    },
+    {
+      "camp_type": "TypeC",
+      "camp_cnt": 6,
+      "avg_dur_d": 75.5,
+      "target_exposures": 574.0,
+      "redempt_hh": 44.0,
+      "redempt_cnt": 73.0,
+      "hh_redempt_pct": 7.67,
+      "redempt_share_pct": 3.15
+    }
+  ],
+  "pooled_did": {
+    "did_dur_sales": -1.74,
+    "p_dur": 0.67712,
+    "did_post_sales": -18.57,
+    "p_post": 0.00012654,
+    "avg_coupon_cost_per_targeted_hh": 2.71
+  },
+  "stratified_did": [
+    {
+      "pre_spend_tier": "0_活动前零消费",
+      "target_n": 46,
+      "ctrl_n": 880,
+      "target_pre_avg": 0.0,
+      "ctrl_pre_avg": 0.0,
+      "redempt_pct": 0.0,
+      "did_dur_sales": 57.87,
+      "p_dur": 0.0178,
+      "did_post_sales": 67.23,
+      "p_post": 0.0051,
+      "net_112d_did": 125.1,
+      "did_dur_trips": 1.24,
+      "avg_coupon_cost": 0.52
+    },
+    {
+      "pre_spend_tier": "1_低消费(<$150)",
+      "target_n": 636,
+      "ctrl_n": 2111,
+      "target_pre_avg": 83.6,
+      "ctrl_pre_avg": 59.2,
+      "redempt_pct": 6.6,
+      "did_dur_sales": 30.39,
+      "p_dur": 0.0,
+      "did_post_sales": 34.87,
+      "p_post": 0.0,
+      "net_112d_did": 65.26,
+      "did_dur_trips": 0.45,
+      "avg_coupon_cost": 0.74
+    },
+    {
+      "pre_spend_tier": "2_中消费($150-$400)",
+      "target_n": 1274,
+      "ctrl_n": 908,
+      "target_pre_avg": 270.0,
+      "ctrl_pre_avg": 243.6,
+      "redempt_pct": 13.81,
+      "did_dur_sales": 63.69,
+      "p_dur": 0.0,
+      "did_post_sales": 49.35,
+      "p_post": 0.0,
+      "net_112d_did": 113.03,
+      "did_dur_trips": 0.59,
+      "avg_coupon_cost": 1.95
+    },
+    {
+      "pre_spend_tier": "3_高消费(>=$400)",
+      "target_n": 1330,
+      "ctrl_n": 315,
+      "target_pre_avg": 708.0,
+      "ctrl_pre_avg": 670.0,
+      "redempt_pct": 26.32,
+      "did_dur_sales": 36.08,
+      "p_dur": 0.0199,
+      "did_post_sales": 53.11,
+      "p_post": 0.002,
+      "net_112d_did": 89.19,
+      "did_dur_trips": 0.52,
+      "avg_coupon_cost": 4.46
+    }
+  ],
+  "subsidy_concentration": [
+    {
+      "pre_spend_tier": "0_活动前零消费",
+      "targeted_exposures": 46,
+      "target_share_pct": 1.4,
+      "redeemed_hh": 0.0,
+      "redempt_share_pct": 0.0,
+      "total_coupon_cost": 23.85,
+      "cost_share_pct": 0.27
+    },
+    {
+      "pre_spend_tier": "1_低消费(<$150)",
+      "targeted_exposures": 636,
+      "target_share_pct": 19.35,
+      "redeemed_hh": 42.0,
+      "redempt_share_pct": 7.39,
+      "total_coupon_cost": 468.1,
+      "cost_share_pct": 5.26
+    },
+    {
+      "pre_spend_tier": "2_中消费($150-$400)",
+      "targeted_exposures": 1274,
+      "target_share_pct": 38.77,
+      "redeemed_hh": 176.0,
+      "redempt_share_pct": 30.99,
+      "total_coupon_cost": 2481.14,
+      "cost_share_pct": 27.88
+    },
+    {
+      "pre_spend_tier": "3_高消费(>=$400)",
+      "targeted_exposures": 1330,
+      "target_share_pct": 40.47,
+      "redeemed_hh": 350.0,
+      "redempt_share_pct": 61.62,
+      "total_coupon_cost": 5926.43,
+      "cost_share_pct": 66.59
+    }
+  ],
+  "dept_efficiency": [
+    {
+      "department": "GROCERY",
+      "baskets": 215177,
+      "dept_sales": 4093811.0,
+      "sales_share_pct": 55.37,
+      "retail_disc_depth_pct": 16.62,
+      "coupon_disc_total": 29274.0,
+      "avg_attached_basket_sales": 32.78,
+      "avg_attached_depts": 2.82
+    },
+    {
+      "department": "DRUG GM",
+      "baskets": 117794,
+      "dept_sales": 1055357.0,
+      "sales_share_pct": 14.27,
+      "retail_disc_depth_pct": 9.03,
+      "coupon_disc_total": 7497.0,
+      "avg_attached_basket_sales": 40.19,
+      "avg_attached_depts": 3.22
+    },
+    {
+      "department": "PRODUCE",
+      "baskets": 88926,
+      "dept_sales": 557438.0,
+      "sales_share_pct": 7.54,
+      "retail_disc_depth_pct": 10.93,
+      "coupon_disc_total": 521.0,
+      "avg_attached_basket_sales": 52.96,
+      "avg_attached_depts": 4.03
+    },
+    {
+      "department": "MEAT",
+      "baskets": 53343,
+      "dept_sales": 548786.0,
+      "sales_share_pct": 7.42,
+      "retail_disc_depth_pct": 24.36,
+      "coupon_disc_total": 64.0,
+      "avg_attached_basket_sales": 62.27,
+      "avg_attached_depts": 4.37
+    },
+    {
+      "department": "MEAT-PCKGD",
+      "baskets": 58393,
+      "dept_sales": 412437.0,
+      "sales_share_pct": 5.58,
+      "retail_disc_depth_pct": 22.44,
+      "coupon_disc_total": 1467.0,
+      "avg_attached_basket_sales": 60.73,
+      "avg_attached_depts": 4.26
+    },
+    {
+      "department": "DELI",
+      "baskets": 35563,
+      "dept_sales": 260866.0,
+      "sales_share_pct": 3.53,
+      "retail_disc_depth_pct": 7.93,
+      "coupon_disc_total": 177.0,
+      "avg_attached_basket_sales": 56.53,
+      "avg_attached_depts": 4.26
+    },
+    {
+      "department": "PASTRY",
+      "baskets": 30050,
+      "dept_sales": 121740.0,
+      "sales_share_pct": 1.65,
+      "retail_disc_depth_pct": 12.62,
+      "coupon_disc_total": 72.0,
+      "avg_attached_basket_sales": 49.12,
+      "avg_attached_depts": 4.18
+    },
+    {
+      "department": "NUTRITION",
+      "baskets": 16781,
+      "dept_sales": 97669.0,
+      "sales_share_pct": 1.32,
+      "retail_disc_depth_pct": 11.1,
+      "coupon_disc_total": 250.0,
+      "avg_attached_basket_sales": 62.35,
+      "avg_attached_depts": 4.58
+    }
+  ],
+  "breakeven_matrix": [
+    {
+      "每户投放+券补贴总成本($)": 2.0,
+      "毛利率20%回本需户均净增销额($)": 10.0,
+      "毛利率25%回本需户均净增销额($)": 8.0,
+      "毛利率30%回本需户均净增销额($)": 6.67
+    },
+    {
+      "每户投放+券补贴总成本($)": 4.0,
+      "毛利率20%回本需户均净增销额($)": 20.0,
+      "毛利率25%回本需户均净增销额($)": 16.0,
+      "毛利率30%回本需户均净增销额($)": 13.33
+    },
+    {
+      "每户投放+券补贴总成本($)": 6.0,
+      "毛利率20%回本需户均净增销额($)": 30.0,
+      "毛利率25%回本需户均净增销额($)": 24.0,
+      "毛利率30%回本需户均净增销额($)": 20.0
+    },
+    {
+      "每户投放+券补贴总成本($)": 8.0,
+      "毛利率20%回本需户均净增销额($)": 40.0,
+      "毛利率25%回本需户均净增销额($)": 32.0,
+      "毛利率30%回本需户均净增销额($)": 26.67
+    }
+  ]
+}
